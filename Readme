@@ -1,0 +1,59 @@
+Port Scanner (Python)
+
+Project Description
+
+Port Scanner is a Python-based project that checks selected network ports and identifies whether they are open or closed using the socket library.
+
+Features
+
+- Checks selected network ports.
+- Identifies open and closed ports.
+- Uses Python socket programming.
+- Displays scanning results.
+- Handles connection errors.
+- Shows scanning completion status.
+
+Technologies Used
+
+- Python
+- Socket Library
+- Pydroid 3
+
+Ports Checked
+
+- 21
+- 22
+- 23
+- 80
+- 443
+- 3306
+- 8080
+
+How to Run
+
+1. Open the project in Pydroid 3.
+2. Run "port_scanner.py".
+3. Enter "127.0.0.1" for local testing.
+4. View the port scanning results.
+
+Sample Output
+
+PORT SCANNER
+
+Scanning started...
+
+Port 21: CLOSED
+Port 22: CLOSED
+Port 23: CLOSED
+Port 80: CLOSED
+Port 443: CLOSED
+Port 3306: CLOSED
+Port 8080: CLOSED
+
+Scanning completed!
+
+Conclusion
+
+This project demonstrates basic network port checking using Python socket programming.
+
+Note: Use this tool only on your own device or systems for which you have permission.
